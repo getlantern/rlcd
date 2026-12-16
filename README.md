@@ -36,7 +36,7 @@ Stdin is read as one text state. Use `--lines` for one state per line, and `--st
 
 ### CLI
 
-A single simple state from stdin:
+A single simple state from stdin compared against [`example.toml`](./cmd/rlcd/example.toml):
 ```sh
 echo "Help! My payouts have been failing for 3 days." | rlcd ask --questions cmd/rlcd/example.toml | jq
 ```
